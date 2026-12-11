@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>요르단 여행·문화 퀴즈</title>
+<meta name="description" content="12문제·3분이면 끝. O/X와 4지선다로 요르단의 환대 문화, 페트라, 사해, 성경의 무대를 만나 보세요.">
+<meta name="theme-color" content="#C2593A">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="김동문 · 중동 읽기">
+<meta property="og:title" content="요르단 여행·문화 퀴즈 | 김동문과 함께하는 중동 읽기">
+<meta property="og:description" content="12문제·3분이면 끝. O/X와 4지선다로 요르단의 환대 문화, 페트라, 사해, 성경의 무대를 만나 보세요.">
+<meta property="og:url" content="https://yahiyakim1020.github.io/middle-east-quiz/jordan/">
+<meta property="og:image" content="https://yahiyakim1020.github.io/middle-east-quiz/assets/jordan-og.png">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="400">
+<meta property="og:image:alt" content="요르단 여행·문화 퀴즈 | 김동문과 함께하는 중동 읽기">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="요르단 여행·문화 퀴즈 | 김동문과 함께하는 중동 읽기">
+<meta name="twitter:description" content="12문제·3분이면 끝. O/X와 4지선다로 요르단의 환대 문화, 페트라, 사해, 성경의 무대를 만나 보세요.">
+<meta name="twitter:image" content="https://yahiyakim1020.github.io/middle-east-quiz/assets/jordan-og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23C2593A'/%3E%3Cpath d='M7 24h18L16 8z' fill='%23FBE1B6'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #F9F3EC;
+    --surface: #FFFFFF;
+    --surface-soft: #F3E8DC;
+    --text: #231914;
+    --text-sub: #6E5B4F;
+    --accent: #C2593A;
+    --accent-dark: #9E4227;
+    --accent-soft: #FCECE6;
+    --gold: #C88A2E;
+    --ok: #1F7A52;
+    --ok-bg: #E7F5EE;
+    --bad: #C0392B;
+    --bad-bg: #FCECEB;
+    --border: rgba(35, 25, 20, 0.10);
+    --shadow: 0 10px 30px rgba(68, 34, 20, 0.08);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17120F;
+      --surface: #221B17;
+      --surface-soft: #2C221D;
+      --text: #F5EDE6;
+      --text-sub: #B7A497;
+      --accent: #E07856;
+      --accent-dark: #C8603F;
+      --accent-soft: rgba(224, 120, 86, 0.16);
+      --gold: #E4A94B;
+      --ok: #44B883;
+      --ok-bg: rgba(68, 184, 131, 0.15);
+      --bad: #EB6B5E;
+      --bad-bg: rgba(235, 107, 94, 0.15);
+      --border: rgba(255, 240, 230, 0.10);
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.55;
+    min-height: 100dvh;
+  }
+  .wrap {
+    max-width: 520px;
+    margin: 0 auto;
+    min-height: 100dvh;
+    padding: 20px 18px calc(28px + env(safe-area-inset-bottom));
+    display: flex;
+    flex-direction: column;
+  }
+  .screen { display: none; flex-direction: column; flex: 1; }
+  .screen.active { display: flex; }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 6px 12px;
+    border-radius: 999px;
+    align-self: flex-start;
+  }
+  h1 {
+    font-family: 'Hahmlet', 'Pretendard', serif;
+    font-size: 28px;
+    line-height: 1.28;
+    margin: 14px 0 8px;
+    letter-spacing: -0.02em;
+  }
+  .meta {
+    font-size: 14px;
+    color: var(--text-sub);
+    margin-bottom: 18px;
+  }
+  .hero-art {
+    width: 100%;
+    border-radius: 20px;
+    background: linear-gradient(160deg, #E8B89A 0%, #C2593A 60%, #7C2F1E 100%);
+    padding: 18px 18px 0;
+    margin-bottom: 18px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    position: relative;
+  }
+  .teaser-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 18px;
+    box-shadow: var(--shadow);
+    margin-bottom: 20px;
+  }
+  .teaser-label {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--gold);
+    margin-bottom: 6px;
+  }
+  .teaser-q {
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0 0 12px;
+  }
+  .ox-preview {
+    display: flex;
+    gap: 10px;
+  }
+  .ox-pill {
+    flex: 1;
+    text-align: center;
+    padding: 10px;
+    border-radius: 12px;
+    background: var(--surface-soft);
+    font-weight: 800;
+    font-size: 18px;
+    color: var(--text-sub);
+  }
+  .btn-primary {
+    margin-top: auto;
+    width: 100%;
+    border: none;
+    border-radius: 16px;
+    padding: 16px 20px;
+    font-size: 17px;
+    font-weight: 700;
+    background: var(--accent);
+    color: #FFFFFF;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(194, 89, 58, 0.28);
+    transition: transform 0.12s ease, background 0.15s ease;
+  }
+  .btn-primary:active { transform: scale(0.985); background: var(--accent-dark); }
+  .btn-secondary {
+    width: 100%;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 14px 18px;
+    font-size: 15px;
+    font-weight: 600;
+    background: var(--surface);
+    color: var(--text);
+    cursor: pointer;
+  }
+
+  /* Quiz */
+  .top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+  }
+  .q-count {
+    font-size: 15px;
+    font-weight: 800;
+    color: var(--accent);
+  }
+  .q-count span { color: var(--text-sub); font-weight: 600; }
+  .tag-pill {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--text-sub);
+    background: var(--surface-soft);
+    padding: 5px 10px;
+    border-radius: 999px;
+  }
+  .progress-track {
+    width: 100%;
+    height: 6px;
+    background: var(--surface-soft);
+    border-radius: 999px;
+    overflow: hidden;
+    margin-bottom: 22px;
+  }
+  .progress-fill {
+    height: 100%;
+    background: var(--accent);
+    width: 10%;
+    border-radius: 999px;
+    transition: width 0.28s ease;
+  }
+  .q-title {
+    font-family: 'Hahmlet', 'Pretendard', serif;
+    font-size: 21px;
+    line-height: 1.42;
+    margin: 0 0 20px;
+    letter-spacing: -0.015em;
+  }
+  .options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .options.ox-mode {
+    flex-direction: row;
+    gap: 12px;
+  }
+  .opt-btn {
+    width: 100%;
+    text-align: left;
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: 15px;
+    padding: 15px 16px;
+    font-size: 15.5px;
+    font-weight: 600;
+    color: var(--text);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.03);
+    transition: border-color 0.15s ease, background 0.15s ease, transform 0.1s ease;
+  }
+  .opt-btn:active:not(:disabled) { transform: scale(0.99); }
+  .opt-btn:disabled { cursor: default; }
+  .opt-num {
+    flex-shrink: 0;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--surface-soft);
+    color: var(--text-sub);
+    font-size: 13px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .options.ox-mode .opt-btn {
+    flex: 1;
+    justify-content: center;
+    flex-direction: column;
+    padding: 26px 12px;
+    font-size: 34px;
+    font-weight: 800;
+    gap: 4px;
+  }
+  .options.ox-mode .ox-sub {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-sub);
+  }
+  .opt-btn.correct {
+    border-color: var(--ok);
+    background: var(--ok-bg);
+    color: var(--ok);
+  }
+  .opt-btn.correct .opt-num {
+    background: var(--ok);
+    color: #fff;
+  }
+  .opt-btn.wrong {
+    border-color: var(--bad);
+    background: var(--bad-bg);
+    color: var(--bad);
+  }
+  .opt-btn.wrong .opt-num {
+    background: var(--bad);
+    color: #fff;
+  }
+
+  .explain-box {
+    display: none;
+    margin-top: 18px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 14px;
+    padding: 15px 16px;
+    animation: fadeUp 0.2s ease;
+  }
+  .explain-box.show { display: block; }
+  .explain-head {
+    font-size: 13px;
+    font-weight: 800;
+    margin-bottom: 6px;
+    color: var(--accent);
+  }
+  .explain-text {
+    font-size: 14.5px;
+    color: var(--text);
+    margin: 0;
+  }
+  .next-wrap {
+    margin-top: auto;
+    padding-top: 18px;
+    display: none;
+  }
+  .next-wrap.show { display: block; }
+
+  /* Result */
+  .score-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    padding: 26px 20px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    margin: 12px 0 18px;
+  }
+  .score-badge {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+  }
+  .score-num {
+    font-family: 'Hahmlet', serif;
+    font-size: 48px;
+    font-weight: 800;
+    color: var(--accent);
+    line-height: 1.1;
+    margin: 4px 0;
+  }
+  .score-num span { font-size: 20px; color: var(--text-sub); font-weight: 600; }
+  .tier-title {
+    font-size: 20px;
+    font-weight: 800;
+    margin: 10px 0 8px;
+  }
+  .tier-desc {
+    font-size: 14.5px;
+    color: var(--text-sub);
+    margin: 0;
+  }
+  .review-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 18px;
+  }
+  .review-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 11px 14px;
+    font-size: 13.5px;
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+  }
+  .rev-mark { font-weight: 800; flex-shrink: 0; }
+  .rev-mark.ok { color: var(--ok); }
+  .rev-mark.bad { color: var(--bad); }
+  .byline {
+    text-align: center;
+    font-size: 12.5px;
+    color: var(--text-sub);
+    margin-top: 14px;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <!-- Start Screen -->
+  <section id="screen-start" class="screen active">
+    <span class="eyebrow">MARHABA, JORDAN! · OX &amp; 4지선다</span>
+    <h1>요르단 여행·문화,<br>몇 점일까?</h1>
+    <div class="meta">총 12문제 · 3분이면 끝 · 중동문화연결자 김동문</div>
+
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 360 130" width="100%" height="120" style="display:block">
+        <circle cx="295" cy="34" r="22" fill="#FBE1B6" opacity="0.9"/>
+        <path d="M0 112 Q70 76 135 96 T260 88 T360 105 L360 130 L0 130 Z" fill="#8B3723" opacity="0.55"/>
+        <path d="M115 130 L115 48 L145 34 L215 34 L245 48 L245 130 Z" fill="#F3C7A9" opacity="0.22"/>
+        <rect x="135" y="56" width="10" height="74" fill="#FBE5D3" opacity="0.35"/>
+        <rect x="160" y="56" width="10" height="74" fill="#FBE5D3" opacity="0.35"/>
+        <rect x="190" y="56" width="10" height="74" fill="#FBE5D3" opacity="0.35"/>
+        <rect x="215" y="56" width="10" height="74" fill="#FBE5D3" opacity="0.35"/>
+        <path d="M168 130 L168 84 Q180 72 192 84 L192 130 Z" fill="#4E1B10" opacity="0.65"/>
+        <path d="M0 120 Q90 102 180 116 T360 114 L360 130 L0 130 Z" fill="#5D2214" opacity="0.8"/>
+      </svg>
+    </div>
+
+    <div class="teaser-card">
+      <div class="teaser-label">미리 보기 문제</div>
+      <p class="teaser-q">Q. 요르단은 중동 나라여서 석유가 많이 나고 물가도 아주 싸다?</p>
+      <div class="ox-preview">
+        <div class="ox-pill">O</div>
+        <div class="ox-pill">X</div>
+      </div>
+    </div>
+
+    <button class="btn-primary" id="btn-start">퀴즈 시작하기</button>
+    <div class="byline">중동문화연결자 · 김동문</div>
+  </section>
+
+  <!-- Quiz Screen -->
+  <section id="screen-quiz" class="screen">
+    <div class="top-bar">
+      <div class="q-count" id="q-count">Q1 <span>/ 10</span></div>
+      <div class="tag-pill" id="q-tag">AMMAN</div>
+    </div>
+    <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+
+    <h2 class="q-title" id="q-title"></h2>
+    <div class="options" id="options"></div>
+
+    <div class="explain-box" id="explain-box">
+      <div class="explain-head" id="explain-head">정답 해설</div>
+      <p class="explain-text" id="explain-text"></p>
+    </div>
+
+    <div class="next-wrap" id="next-wrap">
+      <button class="btn-primary" id="btn-next">다음 문제</button>
+    </div>
+  </section>
+
+  <!-- Result Screen -->
+  <section id="screen-result" class="screen">
+    <div class="score-card">
+      <div class="score-badge" id="result-badge">요르단 문화 능력치</div>
+      <div class="score-num" id="score-num">0 <span>/ 10</span></div>
+      <div class="tier-title" id="tier-title"></div>
+      <p class="tier-desc" id="tier-desc"></p>
+    </div>
+
+    <div class="review-list" id="review-list"></div>
+
+    <button class="btn-primary" id="btn-retry">처음부터 다시 풀기</button>
+    <div class="byline">한국 문화와 중동 문화 사이에 다리를 놓는 사람 · 김동문</div>
+  </section>
+</div>
+
+<script>
+const QUESTIONS = [
+  {
+    tag: "AMMAN",
+    type: "mc",
+    q: "요르단에서 현지인 집이나 천막에 초대받아 아랍식 커피(카흐와)를 대접받을 때, '이제 그만 마시겠습니다'라는 뜻의 행동은?",
+    opts: [
+      "컵을 뒤집어 놓는다",
+      "컵을 두 손으로 감싼다",
+      "빈 잔을 좌우로 가볍게 흔든다",
+      "컵 위에 손바닥을 얹는다"
+    ],
+    ans: 2,
+    exp: "요르단·베두인 환대 문화에서는 잔이 비면 계속 따라 주는 게 예의예요! 충분히 마셨다면 빈 잔을 좌우로 살며시 흔들어 건네야 '고맙지만 이제 충분합니다'라는 신호가 됩니다."
+  },
+  {
+    tag: "PETRA",
+    type: "mc",
+    q: "영화 〈인디아나 존스〉에도 등장한 페트라의 대표 건축물 '알 카즈네(Al-Khazneh, 보물창고)'는 원래 어떤 용도였을까?",
+    opts: [
+      "나바테아 왕국의 보물 금고",
+      "나바테아 왕실의 무덤·장례 영묘",
+      "로마 총독의 여름 궁전",
+      "사막 대상들의 숙소"
+    ],
+    ans: 1,
+    exp: "이름('보물창고') 때문에 금고로 오해하기 쉽지만, 고고학계에서는 나바테아 왕 아레타스 4세 무렵의 왕실 무덤·장례 기념물로 봅니다. 꼭대기 항아리에 보물이 들었을 거라 믿고 쏜 총탄 흔적도 남아 있어요!"
+  },
+  {
+    tag: "WADI RUM",
+    type: "ox",
+    q: "요르단은 금요일과 토요일이 주말이다?",
+    ans: 0,
+    exp: "맞아요(O)! 이슬람권인 요르단은 금요일이 주일 예배일(주무아)이라 금·토 주말제를 씁니다. 반대로 일요일은 평일 첫날이라 관공서와 상점이 모두 정상 문을 열어요."
+  },
+  {
+    tag: "BIBLE & HISTORY",
+    type: "yn",
+    q: "요르단은 모세, 엘리야, 세례 요한이 삶을 마친 장소이다.",
+    ans: 0,
+    exp: "예! 모세는 모압 땅 느보산에서, 엘리야는 요단 동편(길르앗 건너편)에서 회오리바람으로 들려 올라갔고, 세례 요한은 사해 동쪽 헤롯의 요새 마케루스(오늘날 요르단 무카위르)에서 순교했습니다."
+  },
+  {
+    tag: "CULTURE",
+    type: "ox",
+    q: "요르단 전통 음식 '만사프(Mansaf)'는 숟가락 없이 오른손으로만 먹는 것이 전통 예절이다?",
+    ans: 0,
+    exp: "맞아요(O)! 자미드(마른 요구르트) 소스를 부은 양고기와 밥을 큰 쟁반에 담아 여럿이 둘러앉아 오른손으로 뭉쳐 먹습니다. 왼손은 식사에 쓰지 않는 것이 전통이에요."
+  },
+  {
+    tag: "DEAD SEA",
+    type: "ox",
+    q: "요르단 쪽 사해(Dead Sea)는 지구 육지 표면에서 가장 낮은 곳이다?",
+    ans: 0,
+    exp: "맞아요(O)! 해발 약 -430m 안팎의 지구상 육지 최저지대이자 염분이 일반 바다의 약 10배에 달해 물에 둥둥 뜹니다. 다만 소금기가 눈에 들어가면 매우 따가우니 잠수는 금물이에요."
+  },
+  {
+    tag: "JERASH",
+    type: "mc",
+    q: "암만 북쪽 '제라시(Jerash)'가 '중동의 폼페이'로 불리는 이유는?",
+    opts: [
+      "화산재에 묻혀 있다가 발굴되어서",
+      "로마 시대 열주 도로와 원형극장·광장이 놀라울 만큼 온전하게 남아서",
+      "폼페이 총독이 직접 설계한 도시여서",
+      "로마군 해군 기지가 있던 항구 도시여서"
+    ],
+    ans: 1,
+    exp: "화산재 때문은 아니지만, 749년 대지진 이후 흙과 모래에 오래 덮여 있던 덕분에 로마 속주 도시(게라사)의 웅장한 골격이 고스란히 보존되었어요."
+  },
+  {
+    tag: "MOUNT NEBO",
+    type: "ox",
+    q: "구약 성경에서 모세가 가나안 땅을 바라보고 숨을 거둔 '느보산'은 오늘날 요르단에 있다?",
+    ans: 0,
+    exp: "맞아요(O)! 마다바 서쪽, 사해가 내려다보이는 느보산 정상에 서면 맑은 날 여리고와 유다 산지, 예루살렘 능선까지 한눈에 들어옵니다."
+  },
+  {
+    tag: "ETIQUETTE",
+    type: "mc",
+    q: "요르단에서 현지인이 '앗쌀라무 알라이쿰(당신에게 평화가 있기를)'이라고 인사할 때, 가장 알맞은 화답은?",
+    opts: [
+      "슈크란(Shukran)",
+      "마르하바(Marhaba)",
+      "와 알라이쿠뭇 쌀람(Wa Alaikumus-Salam)",
+      "인샬라(Inshallah)"
+    ],
+    ans: 2,
+    exp: "'그리고 당신에게도 평화가 있기를!'이라는 뜻의 '와 알라이쿠뭇 쌀람'으로 답하면 현지인들의 표정이 단번에 환해집니다."
+  },
+  {
+    tag: "CULTURE",
+    type: "ox",
+    q: "요르단은 중동 국가여서 석유가 많이 나고 물가도 아주 싸다?",
+    ans: 1,
+    exp: "아닙니다(X)! 사우디·이라크와 달리 석유가 거의 나지 않는 비산유국이자 세계적인 물 부족 국가예요. 화폐(요르단 디나르, JOD) 가치도 높아 체감 물가가 생각보다 높다는 점, 여행 전 꼭 알아두세요!"
+  },
+  {
+    tag: "ABOUT",
+    type: "yn",
+    q: "김동문은 요르단 전문가이다",
+    ans: 1,
+    exp: "김동문은 요르단에 거주하며 사역했다. 지금도 요르단에 대해 관심을 갖고 배우고 익히고 있는 연구하는 사람, 배우는 사람이다."
+  },
+  {
+    tag: "BIBLE & HISTORY",
+    type: "yn",
+    q: "요르단은 성경의 무대로서의 성지가 아니다. 성지는 이스라엘이다.",
+    ans: 1,
+    exp: "요르단은 창세기 소돔·고모라의 무대이며 룻기의 무대이며 모세, 엘리야, 엘리사, 세례 요한, 예수의 활동 무대이다. 르우벤, 므낫세, 갓 지파가 분배받은 땅이다."
+  }
+];
+
+let idx = 0;
+let score = 0;
+let history = [];
+
+const sStart = document.getElementById("screen-start");
+const sQuiz = document.getElementById("screen-quiz");
+const sResult = document.getElementById("screen-result");
+
+function showScreen(el) {
+  [sStart, sQuiz, sResult].forEach(s => s.classList.remove("active"));
+  el.classList.add("active");
+  window.scrollTo({ top: 0, behavior: "instant" });
+}
+
+function renderQuestion() {
+  const item = QUESTIONS[idx];
+  document.getElementById("q-count").innerHTML = `Q${idx + 1} <span>/ ${QUESTIONS.length}</span>`;
+  document.getElementById("q-tag").textContent = item.tag;
+  document.getElementById("progress-fill").style.width = `${((idx + 1) / QUESTIONS.length) * 100}%`;
+  document.getElementById("q-title").textContent = `Q. ${item.q}`;
+
+  const optWrap = document.getElementById("options");
+  optWrap.innerHTML = "";
+  const isBinary = item.type === "ox" || item.type === "yn";
+  optWrap.className = isBinary ? "options ox-mode" : "options";
+
+  const labels = item.type === "ox" ? ["O", "X"] : item.type === "yn" ? ["예", "아니오"] : item.opts;
+  labels.forEach((label, i) => {
+    const btn = document.createElement("button");
+    btn.className = "opt-btn";
+    if (item.type === "ox") {
+      btn.innerHTML = `<span>${label}</span><span class="ox-sub">${i === 0 ? "그렇다" : "아니다"}</span>`;
+    } else if (item.type === "yn") {
+      btn.innerHTML = `<span style="font-size:24px">${label}</span>`;
+    } else {
+      btn.innerHTML = `<span class="opt-num">${i + 1}</span><span>${label}</span>`;
+    }
+    btn.addEventListener("click", () => selectOption(i));
+    optWrap.appendChild(btn);
+  });
+
+  document.getElementById("explain-box").classList.remove("show");
+  document.getElementById("next-wrap").classList.remove("show");
+  document.getElementById("btn-next").textContent = idx === QUESTIONS.length - 1 ? "결과 보기" : "다음 문제";
+}
+
+function selectOption(chosen) {
+  const item = QUESTIONS[idx];
+  const btns = Array.from(document.querySelectorAll("#options .opt-btn"));
+  btns.forEach(b => b.disabled = true);
+
+  const isCorrect = chosen === item.ans;
+  if (isCorrect) score++;
+  history.push({ q: item.q, ok: isCorrect });
+
+  btns[item.ans].classList.add("correct");
+  if (!isCorrect) btns[chosen].classList.add("wrong");
+
+  document.getElementById("explain-head").textContent = isCorrect ? "정답입니다! · 해설" : "아쉬워요! · 정답 해설";
+  document.getElementById("explain-text").textContent = item.exp;
+  document.getElementById("explain-box").classList.add("show");
+  document.getElementById("next-wrap").classList.add("show");
+}
+
+function renderResult() {
+  document.getElementById("score-num").innerHTML = `${score} <span>/ ${QUESTIONS.length}</span>`;
+  let title, desc;
+  if (score >= 10) {
+    title = "베두인 천막에도 바로 앉을 현지 고수!";
+    desc = "요르단의 역사와 환대 문화를 깊이 이해하고 계시네요. 이제 곁에 서서 함께 이야기를 나눌 준비가 되셨습니다.";
+  } else if (score >= 5) {
+    title = "눈이 트이기 시작한 여행자";
+    desc = "핵심은 이미 알고 계세요! 몇 가지 오해만 걷어내면 요르단의 풍경과 사람이 훨씬 입체적으로 다가올 거예요.";
+  } else {
+    title = "설레는 요르단 첫걸음";
+    desc = "지금부터 알아가면 됩니다! 다른 문화를 이해하는 첫걸음은 늘 '그 자리에 서 보는 것'에서 시작하니까요.";
+  }
+  document.getElementById("tier-title").textContent = title;
+  document.getElementById("tier-desc").textContent = desc;
+
+  const list = document.getElementById("review-list");
+  list.innerHTML = "";
+  history.forEach((h, i) => {
+    const row = document.createElement("div");
+    row.className = "review-item";
+    row.innerHTML = `<span class="rev-mark ${h.ok ? "ok" : "bad"}">${h.ok ? "O" : "X"}</span><span><strong>Q${i + 1}.</strong> ${h.q}</span>`;
+    list.appendChild(row);
+  });
+}
+
+document.getElementById("btn-start").addEventListener("click", () => {
+  idx = 0; score = 0; history = [];
+  showScreen(sQuiz);
+  renderQuestion();
+});
+
+document.getElementById("btn-next").addEventListener("click", () => {
+  if (idx < QUESTIONS.length - 1) {
+    idx++;
+    renderQuestion();
+  } else {
+    showScreen(sResult);
+    renderResult();
+  }
+});
+
+document.getElementById("btn-retry").addEventListener("click", () => {
+  idx = 0; score = 0; history = [];
+  showScreen(sStart);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>이집트 여행·문화 퀴즈</title>
+<meta name="description" content="12문제·3분이면 끝. O/X와 4지선다로 이집트의 피라미드, 나일강, 이슬람 문화를 만나 보세요.">
+<meta name="theme-color" content="#1C5675">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="김동문 · 중동 읽기">
+<meta property="og:title" content="이집트 여행·문화 퀴즈 | 김동문과 함께하는 중동 읽기">
+<meta property="og:description" content="12문제·3분이면 끝. O/X와 4지선다로 이집트의 피라미드, 나일강, 이슬람 문화를 만나 보세요.">
+<meta property="og:url" content="https://yahiyakim1020.github.io/middle-east-quiz/egypt/">
+<meta property="og:image" content="https://yahiyakim1020.github.io/middle-east-quiz/assets/egypt-og.png">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="400">
+<meta property="og:image:alt" content="이집트 여행·문화 퀴즈 | 김동문과 함께하는 중동 읽기">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="이집트 여행·문화 퀴즈 | 김동문과 함께하는 중동 읽기">
+<meta name="twitter:description" content="12문제·3분이면 끝. O/X와 4지선다로 이집트의 피라미드, 나일강, 이슬람 문화를 만나 보세요.">
+<meta name="twitter:image" content="https://yahiyakim1020.github.io/middle-east-quiz/assets/egypt-og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23C2593A'/%3E%3Cpath d='M7 24h18L16 8z' fill='%23FBE1B6'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #F6F4EC;
+    --surface: #FFFFFF;
+    --surface-soft: #EBE6D6;
+    --text: #16212A;
+    --text-sub: #546471;
+    --accent: #1C5675;
+    --accent-dark: #133F57;
+    --accent-soft: #E3EFF5;
+    --gold: #B68228;
+    --ok: #1F7A52;
+    --ok-bg: #E7F5EE;
+    --bad: #C0392B;
+    --bad-bg: #FCECEB;
+    --border: rgba(22, 33, 42, 0.10);
+    --shadow: 0 10px 30px rgba(18, 43, 61, 0.08);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #10171D;
+      --surface: #18232C;
+      --surface-soft: #21303C;
+      --text: #EEF3F6;
+      --text-sub: #9BB0BF;
+      --accent: #4DA3CC;
+      --accent-dark: #3787AD;
+      --accent-soft: rgba(77, 163, 204, 0.16);
+      --gold: #E0AC4F;
+      --ok: #44B883;
+      --ok-bg: rgba(68, 184, 131, 0.15);
+      --bad: #EB6B5E;
+      --bad-bg: rgba(235, 107, 94, 0.15);
+      --border: rgba(230, 242, 250, 0.10);
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.55;
+    min-height: 100dvh;
+  }
+  .wrap {
+    max-width: 520px;
+    margin: 0 auto;
+    min-height: 100dvh;
+    padding: 20px 18px calc(28px + env(safe-area-inset-bottom));
+    display: flex;
+    flex-direction: column;
+  }
+  .screen { display: none; flex-direction: column; flex: 1; }
+  .screen.active { display: flex; }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 6px 12px;
+    border-radius: 999px;
+    align-self: flex-start;
+  }
+  h1 {
+    font-family: 'Hahmlet', 'Pretendard', serif;
+    font-size: 28px;
+    line-height: 1.28;
+    margin: 14px 0 8px;
+    letter-spacing: -0.02em;
+  }
+  .meta {
+    font-size: 14px;
+    color: var(--text-sub);
+    margin-bottom: 18px;
+  }
+  .hero-art {
+    width: 100%;
+    border-radius: 20px;
+    background: linear-gradient(160deg, #357B9D 0%, #1C5675 58%, #103247 100%);
+    padding: 18px 18px 0;
+    margin-bottom: 18px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+  }
+  .teaser-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 18px;
+    box-shadow: var(--shadow);
+    margin-bottom: 20px;
+  }
+  .teaser-label {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--gold);
+    margin-bottom: 6px;
+  }
+  .teaser-q {
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0 0 12px;
+  }
+  .ox-preview { display: flex; gap: 10px; }
+  .ox-pill {
+    flex: 1;
+    text-align: center;
+    padding: 10px;
+    border-radius: 12px;
+    background: var(--surface-soft);
+    font-weight: 800;
+    font-size: 18px;
+    color: var(--text-sub);
+  }
+  .btn-primary {
+    margin-top: auto;
+    width: 100%;
+    border: none;
+    border-radius: 16px;
+    padding: 16px 20px;
+    font-size: 17px;
+    font-weight: 700;
+    background: var(--accent);
+    color: #FFFFFF;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(28, 86, 117, 0.28);
+    transition: transform 0.12s ease, background 0.15s ease;
+  }
+  .btn-primary:active { transform: scale(0.985); background: var(--accent-dark); }
+
+  /* Quiz */
+  .top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+  }
+  .q-count { font-size: 15px; font-weight: 800; color: var(--accent); }
+  .q-count span { color: var(--text-sub); font-weight: 600; }
+  .tag-pill {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--text-sub);
+    background: var(--surface-soft);
+    padding: 5px 10px;
+    border-radius: 999px;
+  }
+  .progress-track {
+    width: 100%;
+    height: 6px;
+    background: var(--surface-soft);
+    border-radius: 999px;
+    overflow: hidden;
+    margin-bottom: 22px;
+  }
+  .progress-fill {
+    height: 100%;
+    background: var(--accent);
+    width: 10%;
+    border-radius: 999px;
+    transition: width 0.28s ease;
+  }
+  .q-title {
+    font-family: 'Hahmlet', 'Pretendard', serif;
+    font-size: 21px;
+    line-height: 1.42;
+    margin: 0 0 20px;
+    letter-spacing: -0.015em;
+  }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .options.ox-mode { flex-direction: row; gap: 12px; }
+  .opt-btn {
+    width: 100%;
+    text-align: left;
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: 15px;
+    padding: 15px 16px;
+    font-size: 15.5px;
+    font-weight: 600;
+    color: var(--text);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.03);
+    transition: border-color 0.15s ease, background 0.15s ease, transform 0.1s ease;
+  }
+  .opt-btn:active:not(:disabled) { transform: scale(0.99); }
+  .opt-btn:disabled { cursor: default; }
+  .opt-num {
+    flex-shrink: 0;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--surface-soft);
+    color: var(--text-sub);
+    font-size: 13px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .options.ox-mode .opt-btn {
+    flex: 1;
+    justify-content: center;
+    flex-direction: column;
+    padding: 26px 12px;
+    font-size: 34px;
+    font-weight: 800;
+    gap: 4px;
+  }
+  .options.ox-mode .ox-sub {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-sub);
+  }
+  .opt-btn.correct { border-color: var(--ok); background: var(--ok-bg); color: var(--ok); }
+  .opt-btn.correct .opt-num { background: var(--ok); color: #fff; }
+  .opt-btn.wrong { border-color: var(--bad); background: var(--bad-bg); color: var(--bad); }
+  .opt-btn.wrong .opt-num { background: var(--bad); color: #fff; }
+
+  .explain-box {
+    display: none;
+    margin-top: 18px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 14px;
+    padding: 15px 16px;
+    animation: fadeUp 0.2s ease;
+  }
+  .explain-box.show { display: block; }
+  .explain-head { font-size: 13px; font-weight: 800; margin-bottom: 6px; color: var(--accent); }
+  .explain-text { font-size: 14.5px; color: var(--text); margin: 0; }
+  .next-wrap { margin-top: auto; padding-top: 18px; display: none; }
+  .next-wrap.show { display: block; }
+
+  /* Result */
+  .score-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    padding: 26px 20px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    margin: 12px 0 18px;
+  }
+  .score-badge {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+  }
+  .score-num {
+    font-family: 'Hahmlet', serif;
+    font-size: 48px;
+    font-weight: 800;
+    color: var(--accent);
+    line-height: 1.1;
+    margin: 4px 0;
+  }
+  .score-num span { font-size: 20px; color: var(--text-sub); font-weight: 600; }
+  .tier-title { font-size: 20px; font-weight: 800; margin: 10px 0 8px; }
+  .tier-desc { font-size: 14.5px; color: var(--text-sub); margin: 0; }
+  .review-list { display: flex; flex-direction: column; gap: 8px; margin-bottom: 18px; }
+  .review-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 11px 14px;
+    font-size: 13.5px;
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+  }
+  .rev-mark { font-weight: 800; flex-shrink: 0; }
+  .rev-mark.ok { color: var(--ok); }
+  .rev-mark.bad { color: var(--bad); }
+  .byline { text-align: center; font-size: 12.5px; color: var(--text-sub); margin-top: 14px; }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <!-- Start Screen -->
+  <section id="screen-start" class="screen active">
+    <span class="eyebrow">AHLAN, EGYPT! · OX &amp; 4지선다</span>
+    <h1>이집트 여행·문화,<br>몇 점일까?</h1>
+    <div class="meta">총 12문제 · 3분이면 끝 · 중동문화연결자 김동문</div>
+
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 360 130" width="100%" height="120" style="display:block">
+        <circle cx="80" cy="36" r="22" fill="#F6D58E" opacity="0.9"/>
+        <polygon points="105,114 175,30 245,114" fill="#E3C48D" opacity="0.88"/>
+        <polygon points="175,30 245,114 210,114" fill="#B58E4F" opacity="0.65"/>
+        <polygon points="215,114 268,48 322,114" fill="#D5B278" opacity="0.78"/>
+        <polygon points="268,48 322,114 295,114" fill="#9A753A" opacity="0.65"/>
+        <path d="M0 112 Q120 104 240 112 T360 108 L360 130 L0 130 Z" fill="#174763" opacity="0.9"/>
+        <path d="M35 121 Q90 117 145 121" stroke="#8BD0EE" stroke-width="2" fill="none" opacity="0.6"/>
+        <path d="M210 123 Q265 119 320 123" stroke="#8BD0EE" stroke-width="2" fill="none" opacity="0.6"/>
+      </svg>
+    </div>
+
+    <div class="teaser-card">
+      <div class="teaser-label">미리 보기 문제</div>
+      <p class="teaser-q">Q. 피라미드를 지은 사람들은 모두 채찍 맞으며 일하던 노예들이었다?</p>
+      <div class="ox-preview">
+        <div class="ox-pill">O</div>
+        <div class="ox-pill">X</div>
+      </div>
+    </div>
+
+    <button class="btn-primary" id="btn-start">퀴즈 시작하기</button>
+    <div class="byline">중동문화연결자 · 김동문</div>
+  </section>
+
+  <!-- Quiz Screen -->
+  <section id="screen-quiz" class="screen">
+    <div class="top-bar">
+      <div class="q-count" id="q-count">Q1 <span>/ 10</span></div>
+      <div class="tag-pill" id="q-tag">GIZA</div>
+    </div>
+    <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+
+    <h2 class="q-title" id="q-title"></h2>
+    <div class="options" id="options"></div>
+
+    <div class="explain-box" id="explain-box">
+      <div class="explain-head" id="explain-head">정답 해설</div>
+      <p class="explain-text" id="explain-text"></p>
+    </div>
+
+    <div class="next-wrap" id="next-wrap">
+      <button class="btn-primary" id="btn-next">다음 문제</button>
+    </div>
+  </section>
+
+  <!-- Result Screen -->
+  <section id="screen-result" class="screen">
+    <div class="score-card">
+      <div class="score-badge">이집트 문화 능력치</div>
+      <div class="score-num" id="score-num">0 <span>/ 10</span></div>
+      <div class="tier-title" id="tier-title"></div>
+      <p class="tier-desc" id="tier-desc"></p>
+    </div>
+
+    <div class="review-list" id="review-list"></div>
+
+    <button class="btn-primary" id="btn-retry">처음부터 다시 풀기</button>
+    <div class="byline">한국 문화와 중동 문화 사이에 다리를 놓는 사람 · 김동문</div>
+  </section>
+</div>
+
+<script>
+const QUESTIONS = [
+  {
+    tag: "GIZA",
+    type: "ox",
+    q: "기자의 대피라미드는 고대 세계 7대 불가사의 가운데 오늘날까지 온전히 남아 있는 유일한 건축물이다?",
+    ans: 0,
+    exp: "맞아요(O)! 기원전 2560년경 세워진 쿠푸왕의 대피라미드는 고대 7대 불가사의 중 유일하게 지금까지 제 모습을 지키고 있습니다."
+  },
+  {
+    tag: "GIZA",
+    type: "ox",
+    q: "피라미드를 지은 사람들은 모두 채찍 맞으며 일하던 노예들이었다?",
+    ans: 1,
+    exp: "아닙니다(X)! 널리 퍼진 오해예요. 피라미드 남쪽 작업자 마을(헤이트 엘구라브) 발굴에서는 소고기·생선·빵·맥주를 배급받고 의료 돌봄까지 받은 숙련 장인과 노동자의 흔적이 확인되었습니다."
+  },
+  {
+    tag: "CAIRO",
+    type: "mc",
+    q: "이집트 길거리나 식당에서 누구나 즐겨 먹는 국민 음식 '코샤리(Koshari)'의 주재료 조합은?",
+    opts: [
+      "양고기와 쿠스쿠스",
+      "밥·마카로니·렌틸콩·병아리콩에 토마토소스와 튀긴 양파",
+      "병아리콩 튀김과 요구르트",
+      "밀가루 반죽에 다진 소고기"
+    ],
+    ans: 1,
+    exp: "밥과 파스타, 두 가지 콩 위에 매콤한 토마토소스와 바삭한 튀긴 양파를 얹어 먹는 이집트 최고의 가성비 소울푸드입니다!"
+  },
+  {
+    tag: "NILE",
+    type: "mc",
+    q: "나일강은 세계에서 손꼽히게 긴 강인데, 어느 방향으로 흐를까?",
+    opts: [
+      "북에서 남으로",
+      "남에서 북으로(지중해 쪽으로)",
+      "동에서 서로",
+      "서에서 동으로"
+    ],
+    ans: 1,
+    exp: "강물이 남에서 북으로 흐르기 때문에 지도상 아래쪽인 룩소르·아스완을 '상(上)이집트', 위쪽인 카이로·델타를 '하(下)이집트'라고 부릅니다."
+  },
+  {
+    tag: "NILE",
+    type: "mc",
+    q: "고대 이집트인들에게 나일강의 '동쪽'과 '서쪽'은 어떤 의미였을까?",
+    opts: [
+      "동쪽은 귀족 거주지, 서쪽은 평민 거주지",
+      "동쪽은 해가 뜨는 '산 자의 땅(신전)', 서쪽은 해가 지는 '죽은 자의 땅(무덤)'",
+      "동쪽은 농사지, 서쪽은 군사 기지",
+      "동쪽은 항구, 서쪽은 시장"
+    ],
+    ans: 1,
+    exp: "태양신 라가 동쪽에서 태어나 서쪽으로 지는 순환을 믿었기에, 나일강 동쪽 기슭에는 신전과 삶의 터전을, 서쪽 기슭에는 무덤을 두었습니다."
+  },
+  {
+    tag: "CULTURE",
+    type: "mc",
+    q: "이집트에서 흔히 듣는 '박시시(Baksheesh)'는 어떤 문화에 가까울까?",
+    opts: [
+      "전통 찻집 이름",
+      "작은 도움·수고에 건네는 팁이나 나눔의 관행",
+      "이집트식 흥정 금지 규칙",
+      "라마단 기간 금식 인사"
+    ],
+    ans: 1,
+    exp: "단순한 구걸이 아니라 가진 사람이 작은 수고에 보답하고 나누는 오랜 사회적 관행이에요. 여행 중 소액 지폐를 미리 챙겨 두면 실랑이를 줄일 수 있습니다."
+  },
+  {
+    tag: "OLD CAIRO",
+    type: "ox",
+    q: "이집트 인구의 약 90%가 무슬림이지만, 오랜 기독교 공동체(콥트 정교회)도 약 10% 안팎을 이룬다?",
+    ans: 0,
+    exp: "맞아요(O)! 이집트는 아랍·이슬람 국가이자 사막 교부와 수도원 운동이 시작된 기독교 초기 역사의 땅이기도 합니다. 올드 카이로(콥트 지구)에서 그 깊은 자취를 만날 수 있어요."
+  },
+  {
+    tag: "ETIQUETTE",
+    type: "mc",
+    q: "이집트에서 차를 타거나 식당에서 '마알레쉬(Ma'alesh)'라는 말을 자주 듣는다면 무슨 뜻일까?",
+    opts: [
+      "지금 당장 출발합시다",
+      "괜찮아요, 신경 쓰지 마세요",
+      "가격이 너무 비쌉니다",
+      "사진 찍지 마세요"
+    ],
+    ans: 1,
+    exp: "이집트 사람들이 입에 달고 사는 만능 위로어! 길이 막히거나 약속이 조금 늦어지거나 작은 실수가 생겼을 때 '마알레쉬~' 한마디면 분위기가 한결 부드러워집니다."
+  },
+  {
+    tag: "ALEXANDRIA",
+    type: "ox",
+    q: "이집트의 기독교 공동체(콥트 정교회)는 사도 마가가 세운 고대 알렉산드리아 교회의 뿌리를 오늘날까지 이어오고 있다?",
+    ans: 0,
+    exp: "맞아요(O)! 이집트 콥트 정교회는 1세기 사도 마가가 알렉산드리아에 세운 교회의 전통을 잇는 고대 교회로, 세계 기독교 초기 역사와 수도원 운동의 깊은 뿌리를 지켜오고 있습니다."
+  },
+  {
+    tag: "CLIMATE",
+    type: "ox",
+    q: "이집트는 사막 나라라 한겨울(12~2월)에도 낮밤 모두 찜통처럼 덥다?",
+    ans: 1,
+    exp: "아닙니다(X)! 겨울 낮에는 20℃ 안팎으로 여행하기 가장 쾌적하지만, 해가 지면 일교차가 커서 밤·새벽에는 10℃ 아래로 떨어집니다. 사막 투어나 시내산 일출엔 두꺼운 외투가 필수예요!"
+  },
+  {
+    tag: "ABOUT",
+    type: "yn",
+    q: "김동문은 이집트 전문가이다",
+    ans: 1,
+    exp: "김동문은 이집트에 거주하며 사역했다. 지금도 이집트에 대해 관심을 갖고 배우고 익히고 있는 연구하는 사람, 배우는 사람이다."
+  },
+  {
+    tag: "BIBLE & HISTORY",
+    type: "yn",
+    q: "이집트의 미라 풍습은 믿음의 조상들과 아무런 연관이 없다",
+    ans: 1,
+    exp: "창세기 50장에는 야곱과 요셉이 미라로 만들어지는 이야기가 소개된다."
+  }
+];
+
+let idx = 0;
+let score = 0;
+let history = [];
+
+const sStart = document.getElementById("screen-start");
+const sQuiz = document.getElementById("screen-quiz");
+const sResult = document.getElementById("screen-result");
+
+function showScreen(el) {
+  [sStart, sQuiz, sResult].forEach(s => s.classList.remove("active"));
+  el.classList.add("active");
+  window.scrollTo({ top: 0, behavior: "instant" });
+}
+
+function renderQuestion() {
+  const item = QUESTIONS[idx];
+  document.getElementById("q-count").innerHTML = `Q${idx + 1} <span>/ ${QUESTIONS.length}</span>`;
+  document.getElementById("q-tag").textContent = item.tag;
+  document.getElementById("progress-fill").style.width = `${((idx + 1) / QUESTIONS.length) * 100}%`;
+  document.getElementById("q-title").textContent = `Q. ${item.q}`;
+
+  const optWrap = document.getElementById("options");
+  optWrap.innerHTML = "";
+  const isBinary = item.type === "ox" || item.type === "yn";
+  optWrap.className = isBinary ? "options ox-mode" : "options";
+
+  const labels = item.type === "ox" ? ["O", "X"] : item.type === "yn" ? ["예", "아니오"] : item.opts;
+  labels.forEach((label, i) => {
+    const btn = document.createElement("button");
+    btn.className = "opt-btn";
+    if (item.type === "ox") {
+      btn.innerHTML = `<span>${label}</span><span class="ox-sub">${i === 0 ? "그렇다" : "아니다"}</span>`;
+    } else if (item.type === "yn") {
+      btn.innerHTML = `<span style="font-size:24px">${label}</span>`;
+    } else {
+      btn.innerHTML = `<span class="opt-num">${i + 1}</span><span>${label}</span>`;
+    }
+    btn.addEventListener("click", () => selectOption(i));
+    optWrap.appendChild(btn);
+  });
+
+  document.getElementById("explain-box").classList.remove("show");
+  document.getElementById("next-wrap").classList.remove("show");
+  document.getElementById("btn-next").textContent = idx === QUESTIONS.length - 1 ? "결과 보기" : "다음 문제";
+}
+
+function selectOption(chosen) {
+  const item = QUESTIONS[idx];
+  const btns = Array.from(document.querySelectorAll("#options .opt-btn"));
+  btns.forEach(b => b.disabled = true);
+
+  const isCorrect = chosen === item.ans;
+  if (isCorrect) score++;
+  history.push({ q: item.q, ok: isCorrect });
+
+  btns[item.ans].classList.add("correct");
+  if (!isCorrect) btns[chosen].classList.add("wrong");
+
+  document.getElementById("explain-head").textContent = isCorrect ? "정답입니다! · 해설" : "아쉬워요! · 정답 해설";
+  document.getElementById("explain-text").textContent = item.exp;
+  document.getElementById("explain-box").classList.add("show");
+  document.getElementById("next-wrap").classList.add("show");
+}
+
+function renderResult() {
+  document.getElementById("score-num").innerHTML = `${score} <span>/ ${QUESTIONS.length}</span>`;
+  let title, desc;
+  if (score >= 10) {
+    title = "'마알레쉬'가 절로 나오는 이집트 고수!";
+    desc = "나일강의 흐름부터 피라미드의 진실까지 꿰뚫고 계시네요. 이집트 사람들의 삶과 더욱 깊이 만날 준비가 되셨습니다.";
+  } else if (score >= 5) {
+    title = "카이로 골목이 보이기 시작한 여행자";
+    desc = "기본기를 탄탄히 갖추셨어요! 오늘 푼 해설을 떠올리며 걸으면 이집트가 전혀 다른 얼굴로 다가올 거예요.";
+  } else {
+    title = "나일강 첫 항해를 앞둔 여행자";
+    desc = "지금부터 알아가면 됩니다! 다른 문화를 이해하는 첫걸음은 늘 '그 자리에 서 보는 것'에서 시작하니까요.";
+  }
+  document.getElementById("tier-title").textContent = title;
+  document.getElementById("tier-desc").textContent = desc;
+
+  const list = document.getElementById("review-list");
+  list.innerHTML = "";
+  history.forEach((h, i) => {
+    const row = document.createElement("div");
+    row.className = "review-item";
+    row.innerHTML = `<span class="rev-mark ${h.ok ? "ok" : "bad"}">${h.ok ? "O" : "X"}</span><span><strong>Q${i + 1}.</strong> ${h.q}</span>`;
+    list.appendChild(row);
+  });
+}
+
+document.getElementById("btn-start").addEventListener("click", () => {
+  idx = 0; score = 0; history = [];
+  showScreen(sQuiz);
+  renderQuestion();
+});
+
+document.getElementById("btn-next").addEventListener("click", () => {
+  if (idx < QUESTIONS.length - 1) {
+    idx++;
+    renderQuestion();
+  } else {
+    showScreen(sResult);
+    renderResult();
+  }
+});
+
+document.getElementById("btn-retry").addEventListener("click", () => {
+  idx = 0; score = 0; history = [];
+  showScreen(sStart);
+});
+</script>
+</body>
+</html>
