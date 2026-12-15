@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>예수 탄생, 집의 구조인가 사람의 삶인가 | 김동문 · 배경으로 성경 읽기</title>
+<meta name="description" content="12문항·4분이면 끝. 케네스 베일리 모델을 생활사적으로 검토하는 11가지 논지를 O/X와 4지선다로 짚어 봅니다. 예수 탄생을 집의 구조가 아니라 사람의 삶으로 읽기.">
+<meta name="theme-color" content="#8C4A27">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="김동문 · 중동 읽기">
+<meta property="og:title" content="예수 탄생, 집의 구조인가 사람의 삶인가">
+<meta property="og:description" content="12문항·4분이면 끝. 케네스 베일리 모델을 생활사적으로 검토하는 11가지 논지를 O/X와 4지선다로 짚어 봅니다.">
+<meta property="og:url" content="https://yahiyakim1020.github.io/middle-east-quiz/nativity-housing/">
+<meta property="og:image" content="https://yahiyakim1020.github.io/middle-east-quiz/assets/nativity-housing-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="예수 탄생, 집의 구조인가 사람의 삶인가 | 12문항 논지 퀴즈">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="예수 탄생, 집의 구조인가 사람의 삶인가">
+<meta name="twitter:description" content="12문항·4분이면 끝. 베일리 모델을 생활사적으로 검토하는 11가지 논지 — O/X + 4지선다.">
+<meta name="twitter:image" content="https://yahiyakim1020.github.io/middle-east-quiz/assets/nativity-housing-og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%238C4A27'/%3E%3Cpath d='M6 26h20M8 26V14l8-6 8 6v12' stroke='%23F5E7D8' stroke-width='2.4' fill='none' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #F7F4EE;
+    --surface: #FFFDF9;
+    --surface-2: #EFEAE0;
+    --ink: #231F1A;
+    --muted: #6C655B;
+    --accent: #8C4A27;
+    --accent-soft: #F3E5DB;
+    --olive: #4F6143;
+    --olive-soft: #E5ECE0;
+    --err: #A63A3A;
+    --err-soft: #F9E5E5;
+    --border: #DFD8CA;
+    --radius: 16px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #171512;
+      --surface: #221F1B;
+      --surface-2: #2C2823;
+      --ink: #F2ECE3;
+      --muted: #ABA296;
+      --accent: #D78B62;
+      --accent-soft: #3B281E;
+      --olive: #94B082;
+      --olive-soft: #25301F;
+      --err: #E07A7A;
+      --err-soft: #3D2222;
+      --border: #38332B;
+    }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg); color: var(--ink);
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.55;
+  }
+  .wrap {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 20px 16px calc(32px + env(safe-area-inset-bottom));
+  }
+  header {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 14px;
+    margin-bottom: 18px;
+  }
+  .kicker {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.06em;
+    color: var(--accent); text-transform: uppercase;
+  }
+  h1 {
+    font-family: 'Hahmlet', serif;
+    font-size: 22px; line-height: 1.3; margin: 6px 0 6px;
+  }
+  .sub { font-size: 13.5px; color: var(--muted); margin: 0; }
+
+  .progress-row {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 12px; margin-bottom: 14px; font-size: 13px; color: var(--muted);
+  }
+  .bar {
+    flex: 1; height: 7px; background: var(--surface-2);
+    border-radius: 999px; overflow: hidden;
+  }
+  .bar > i {
+    display: block; height: 100%; width: 0%;
+    background: var(--accent); border-radius: 999px;
+    transition: width 0.28s ease;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px 18px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+  }
+  .q-tag {
+    display: inline-block;
+    font-size: 12px; font-weight: 600;
+    padding: 3px 9px; border-radius: 999px;
+    background: var(--accent-soft); color: var(--accent);
+    margin-bottom: 10px;
+  }
+  .q-text {
+    font-family: 'Hahmlet', serif;
+    font-size: 17.5px; line-height: 1.48;
+    margin: 0 0 16px; font-weight: 600;
+  }
+  .opts { display: grid; gap: 10px; }
+  .opts.ox { grid-template-columns: 1fr 1fr; }
+  button.opt {
+    text-align: left;
+    background: var(--surface-2);
+    color: var(--ink);
+    border: 1.5px solid transparent;
+    border-radius: 12px;
+    padding: 13px 14px;
+    font-size: 14.5px; line-height: 1.45;
+    font-family: inherit;
+    cursor: pointer;
+    transition: transform 0.08s ease, border-color 0.15s ease, background 0.15s ease;
+  }
+  .opts.ox button.opt {
+    text-align: center; font-size: 18px; font-weight: 700; padding: 18px 10px;
+  }
+  button.opt:active { transform: scale(0.99); }
+  button.opt:disabled { cursor: default; }
+  button.opt.correct {
+    background: var(--olive-soft); border-color: var(--olive); color: var(--ink); font-weight: 600;
+  }
+  button.opt.wrong {
+    background: var(--err-soft); border-color: var(--err); color: var(--ink);
+  }
+
+  .explain {
+    margin-top: 16px;
+    padding: 14px;
+    border-radius: 12px;
+    background: var(--surface-2);
+    border-left: 4px solid var(--accent);
+    font-size: 14px;
+    display: none;
+  }
+  .explain.show { display: block; }
+  .explain .verdict {
+    font-weight: 700; margin-bottom: 4px; font-size: 14.5px;
+  }
+  .explain .verdict.ok { color: var(--olive); }
+  .explain .verdict.no { color: var(--err); }
+
+  .actions {
+    margin-top: 16px; display: flex; justify-content: flex-end; gap: 10px;
+  }
+  .btn {
+    border: 0; border-radius: 12px; padding: 12px 18px;
+    font-size: 14.5px; font-weight: 700; font-family: inherit;
+    cursor: pointer;
+  }
+  .btn-primary { background: var(--accent); color: #FFF; }
+  .btn-ghost { background: var(--surface-2); color: var(--ink); }
+
+  .result-score {
+    text-align: center; padding: 12px 0 18px;
+    border-bottom: 1px solid var(--border); margin-bottom: 16px;
+  }
+  .score-num {
+    font-family: 'Hahmlet', serif;
+    font-size: 38px; font-weight: 700; color: var(--accent);
+  }
+  .grade { font-size: 17px; font-weight: 700; margin: 6px 0 4px; }
+  .review-list { display: grid; gap: 10px; margin-top: 12px; }
+  .rev-item {
+    padding: 12px 14px; border-radius: 12px;
+    background: var(--surface-2); font-size: 13.5px;
+  }
+  .rev-item strong { display: block; margin-bottom: 4px; }
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="kicker">성경 배경 비평 · 12문항 퀴즈</div>
+    <h1>예수 탄생, 집의 구조인가 사람의 삶인가</h1>
+    <p class="sub">케네스 베일리 모델에 대한 11가지 논지와 생활사적 전환</p>
+  </header>
+
+  <div id="quiz-view">
+    <div class="progress-row">
+      <span id="p-label">1 / 12</span>
+      <div class="bar"><i id="p-bar"></i></div>
+      <span id="s-label">점수 0</span>
+    </div>
+
+    <div class="card">
+      <span class="q-tag" id="q-tag"></span>
+      <p class="q-text" id="q-text"></p>
+      <div class="opts" id="opts"></div>
+      <div class="explain" id="explain">
+        <div class="verdict" id="verdict"></div>
+        <div id="exp-body"></div>
+      </div>
+      <div class="actions">
+        <button class="btn btn-primary hidden" id="next-btn">다음 문제</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="result-view" class="card hidden">
+    <div class="result-score">
+      <div class="score-num" id="final-score">0 / 12</div>
+      <div class="grade" id="final-grade"></div>
+      <p class="sub" id="final-desc"></p>
+    </div>
+    <div id="wrong-wrap">
+      <strong style="font-size:14.5px;">다시 짚어볼 논지</strong>
+      <div class="review-list" id="review-list"></div>
+    </div>
+    <div class="actions" style="justify-content:center; margin-top:20px;">
+      <button class="btn btn-primary" id="retry-btn">처음부터 다시 풀기</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const QUESTIONS = [
+  {
+    tag: "비판의 핵심 초점",
+    type: "mc",
+    q: "케네스 베일리와 그 해석자들에 대한 문제 제기의 가장 본질적인 초점은 무엇인가?",
+    options: [
+      "예수가 외양간에서 태어났는지, 일반 가정집에서 태어났는지 고고학적으로 확정하는 것",
+      "특정 시대·계층의 주거 형태를 예수 시대 베들레헴 일반 주거로 확대하는 성경 해석 방법론 비판",
+      "중동에는 원래 손님 환대 문화 자체가 없었다는 점을 증명하는 것",
+      "누가복음 본문보다 외경 전승이 더 정확하다는 점을 밝히는 것"
+    ],
+    ans: 1,
+    exp: "단순히 출생 장소 하나를 다투는 것이 아니라, 고대 팔레스타인의 사회경제적 현실과 다양성을 충분히 고려하지 않은 채 특정 주거 모델을 일반화하는 해석 방법론 자체를 비판하는 논지입니다."
+  },
+  {
+    tag: "논지 1 · 시대적 간격",
+    type: "ox",
+    q: "고대 이스라엘의 '네 방 가옥'은 철기시대 양식이므로, 예수 시대 베들레헴 일반 가옥의 근거로 삼으려면 약 600년 사이의 건축문화적 연속성을 먼저 입증해야 한다.",
+    ans: 0,
+    exp: "맞습니다(O). 유다 왕국 멸망(기원전 586년)부터 예수 탄생까지는 약 600년의 간격이 있습니다. 그사이 정치·경제·정착 환경과 건축문화가 변했기에 연속성 입증 없이 바로 연결할 수 없으며, 베일리 자신의 주장과 이를 네 방 가옥과 결합한 후대 해설자의 주장도 구별해야 합니다."
+  },
+  {
+    tag: "논지 2 · 고고학적 편향",
+    type: "mc",
+    q: "고고학적으로 발굴된 가옥이 당시 서민들의 보편적 주거 환경을 대표하기 어려운 이유로 가장 알맞은 것은?",
+    options: [
+      "당시 로마 제국이 서민 가옥의 발굴을 법으로 금지했기 때문",
+      "견고한 석조 가옥만 흔적이 잘 남고, 영세 농민·이동 목축민의 간소한 주거는 흔적이 남기 어렵기 때문",
+      "베들레헴 지역은 고고학 발굴이 단 한 번도 이루어지지 않았기 때문",
+      "고대 팔레스타인에는 석조 가옥이 아예 존재하지 않았기 때문"
+    ],
+    ans: 1,
+    exp: "석재로 견고히 지은 집은 유적으로 많이 남지만, 가난한 주민과 이동 목축민의 간소한 주거는 흔적을 남기기 어렵습니다. 따라서 '많이 발굴되는 집'과 '가장 많이 살던 집'은 일치하지 않습니다."
+  },
+  {
+    tag: "논지 3 · 실제 생활 면적",
+    type: "mc",
+    q: "가버나움에서 공동 마당을 중심으로 여러 방이 배치된 가옥 유적이 발견되었을 때, 한 가족이 그 집 전체를 썼다고 단정할 수 없는 이유는?",
+    options: [
+      "여러 가족이 마당과 시설을 공유하면서 개별적으로는 약 9~10㎡(3평 남짓)의 작은 방을 썼을 가능성이 있기 때문",
+      "가버나움의 방들은 모두 곡식 창고로만 쓰였기 때문",
+      "유대인들은 가족끼리 서로 다른 마을에 흩어져 살았기 때문",
+      "가버나움 가옥에는 지붕이 없어 사람이 살 수 없었기 때문"
+    ],
+    ans: 0,
+    exp: "건물 전체 면적과 한 가족의 실제 생활 면적은 다릅니다. 여러 가구가 마당을 공유하고 단칸방(약 9~10㎡ 비교)에서 온 가족이 먹고 자는 환경이었다면, 거실·부엌·손님방이 독립되어 있었다고 보기 어렵습니다."
+  },
+  {
+    tag: "논지 4 · 환대의 3차원",
+    type: "mc",
+    q: "베일리의 환대 문화 해석을 비판적으로 검토할 때 반드시 구별해야 하는 '환대의 세 가지 차원'으로 바르게 짝지어진 것은?",
+    options: [
+      "환대 의식 · 환대 법률 · 환대 건축",
+      "환대 문화 · 환대 의지 · 환대 능력",
+      "환대 전통 · 환대 혈통 · 환대 재산",
+      "환대 관습 · 환대 언어 · 환대 공간"
+    ],
+    ans: 1,
+    exp: "공동체의 가치인 '환대 문화', 도우려는 태도인 '환대 의지', 그리고 잠자리·음식을 제공할 경제적 여건인 '환대 능력'은 다릅니다. 손님방이 없었어도 가족이 몸을 옮겨 자리를 내어준 옛 한국 농촌처럼, 손님방이 없던 것이지 환대가 없던 것이 아닙니다."
+  },
+  {
+    tag: "논지 5 · 누가복음 11장",
+    type: "ox",
+    q: "누가복음 11장 5~8절의 '밤중에 찾아온 친구' 비유는 당시 일반 가정집에 별도의 손님방과 넉넉한 식량 창고가 갖춰져 있었음을 보여 주는 본문이다.",
+    ans: 1,
+    exp: "틀렸습니다(X). 오히려 손님에게 줄 빵이 없어 이웃에게 빌리러 갔고, 이웃은 '아이들과 함께 잠자리에 들었다'고 말합니다. 별도 손님방과 넉넉한 양식 없이도 제한된 공간에서 환대를 실천하던 서민의 생활 현실을 보여 줍니다."
+  },
+  {
+    tag: "논지 6 · 소와 나귀",
+    type: "mc",
+    q: "고대 팔레스타인에서 소와 나귀가 중요했다는 사실로 '모든 가정에 우릿간과 구유가 있었다'고 볼 수 없는 이유를 가장 잘 설명한 비유는?",
+    options: [
+      "농촌에서 경운기나 1톤 트럭이 중요하고 흔히 쓰인다고 해서 모든 농가가 그것을 소유한 것은 아니다.",
+      "도시에서 비행기가 중요하다고 해서 모든 시민이 공항에 사는 것은 아니다.",
+      "바다에서 배가 중요하다고 해서 모든 집이 항구에 있는 것은 아니다.",
+      "학교에서 칠판이 중요하다고 해서 모든 방에 칠판이 있는 것은 아니다."
+    ],
+    ans: 0,
+    exp: "소와 나귀는 짐 운반, 밭갈이, 맷돌질 등에 쓰인 중요한 생산 수단이었지만, 모든 서민 가정이 이를 소유한 것은 아닙니다. 경운기나 1톤 트럭이 농촌에서 중요해도 모든 농가가 가진 것은 아닌 것과 같습니다."
+  },
+  {
+    tag: "논지 7 · 다윗의 후손",
+    type: "ox",
+    q: "요셉이 다윗의 후손이었으므로, 베들레헴에 실제로 교류하던 친족과 마리아를 맞이할 충분한 손님방이 당연히 보장되어 있었다고 볼 수 있다.",
+    ans: 1,
+    exp: "틀렸습니다(X). 다윗과 요셉 사이에는 약 천 년의 간격이 있습니다. 혈통적 정체성만으로 실제 교류하는 친족 관계, 지역 공동체의 인정, 특별한 대우, 충분한 주거 공간까지 모두 보장되지는 않습니다."
+  },
+  {
+    tag: "논지 8 · 출산과 환대",
+    type: "ox",
+    q: "출산을 앞둔 마리아를 베들레헴 주민들이 외면하지 않고 환대했다 하더라도, 그 사실만으로 출산 장소가 특정한 구조의 손님방이었다고 확정할 수는 없다.",
+    ans: 0,
+    exp: "맞습니다(O). 환대의 여부는 공간의 형태가 아니라 태도와 나눔에 있습니다. 손님방이 있는 집은 방을 내어줄 수 있지만, 단칸방 가정은 가족 공간을 나누고, 동굴 주거 가정은 동굴 안에서 손님을 맞이했을 수 있습니다."
+  },
+  {
+    tag: "논지 9 · 원어 κατάλυμα",
+    type: "mc",
+    q: "헬라어 'κατάλυμα(카탈뤼마)'를 반드시 '일반 가옥의 독립된 손님방'으로 확정할 때 지적되는 논리적 오류는 무엇인가?",
+    options: [
+      "원어 사전을 아예 참고하지 않은 오류",
+      "일반 가옥에 손님방이 있었다고 전제 → 단어를 손님방으로 해석 → 그 단어를 다시 손님방 존재의 근거로 삼는 순환논증",
+      "라틴어 단어를 헬라어로 착각한 오류",
+      "복수형과 단수형을 바꿔 읽은 오류"
+    ],
+    ans: 1,
+    exp: "기존 '여관' 번역을 비판하는 것과 '전용 객실'로 확정하는 것은 별개입니다. 가정집에 별도 손님방이 있었다는 전제를 단어 해석의 근거로 삼고, 다시 그 단어를 주거 구조의 근거로 삼는 순환논증의 위험이 있습니다."
+  },
+  {
+    tag: "논지 10·11 · 구유와 동굴",
+    type: "mc",
+    q: "고대 베들레헴의 '구유'와 '동굴'에 대한 설명으로 가장 타당한 것은?",
+    options: [
+      "구유는 오직 1층 가족 거실 안에만 설치되었고, 동굴은 짐승만 쓰던 버려진 공간이었다.",
+      "구유는 가옥 내부·연결 공간·동굴·우리 등 다양한 곳에 있을 수 있고, 동굴도 일상 주거이자 환대의 공간이었으므로 동굴 출산이 곧 환대 거부는 아니다.",
+      "구유는 동굴에 둘 수 없으므로 구유가 언급된 것 자체가 가정집 출산의 결정적 증거다.",
+      "베들레헴과 유대 산지에는 사람이 살 만한 동굴 지형이 전혀 없었다."
+    ],
+    ans: 1,
+    exp: "구유만으로 특정 건축 구조를 확정할 수 없으며, 베들레헴·유대 산지에서 동굴은 주거·저장·작업 공간으로 널리 쓰였습니다. 동굴에서 산 사람들에게 동굴에서의 환대는 자연스러운 일이므로, 가옥=환대 / 동굴=거부라는 이분법은 성립하지 않습니다."
+  },
+  {
+    tag: "종합 · 관점의 전환",
+    type: "mc",
+    q: "이 11가지 논지가 궁극적으로 제안하는 예수 탄생 배경 연구의 방향 전환은 무엇인가?",
+    options: [
+      "베일리 모델 대신 또 하나의 고정된 가옥 평면도를 새로 그려 넣는 것",
+      "건축(집의 구조) 중심의 성경 배경 연구에서 '사람 중심의 생활사' 연구로 관점을 전환하는 것",
+      "모든 고고학 자료를 폐기하고 상상만으로 본문을 읽는 것",
+      "중동 문화 전체를 하나의 동일한 경제 수준으로 단순화하여 설명하는 것"
+    ],
+    ans: 1,
+    exp: "핵심은 새로운 평면도를 만드는 것이 아니라, 집의 구조보다 그 집에서 살아가던 사람들의 경제 형편과 실제 삶의 다양성을 먼저 살피는 '사람 중심의 생활사'로 관점을 옮기는 데 있습니다."
+  }
+];
+
+const LS_KEY = "nativity_housing_quiz_v1";
+let state = { idx: 0, score: 0, answers: {} };
+try {
+  const saved = localStorage.getItem(LS_KEY);
+  if (saved) {
+    const parsed = JSON.parse(saved);
+    if (parsed && typeof parsed.idx === "number") state = parsed;
+  }
+} catch(e) {}
+
+function save() {
+  try { localStorage.setItem(LS_KEY, JSON.stringify(state)); } catch(e) {}
+}
+
+const quizView = document.getElementById("quiz-view");
+const resultView = document.getElementById("result-view");
+const pLabel = document.getElementById("p-label");
+const sLabel = document.getElementById("s-label");
+const pBar = document.getElementById("p-bar");
+const qTag = document.getElementById("q-tag");
+const qText = document.getElementById("q-text");
+const optsEl = document.getElementById("opts");
+const expEl = document.getElementById("explain");
+const verdictEl = document.getElementById("verdict");
+const expBody = document.getElementById("exp-body");
+const nextBtn = document.getElementById("next-btn");
+
+function render() {
+  if (state.idx >= QUESTIONS.length) {
+    showResult();
+    return;
+  }
+  quizView.classList.remove("hidden");
+  resultView.classList.add("hidden");
+
+  const q = QUESTIONS[state.idx];
+  pLabel.textContent = `${state.idx + 1} / ${QUESTIONS.length}`;
+  sLabel.textContent = `점수 ${state.score}`;
+  pBar.style.width = `${((state.idx + 1) / QUESTIONS.length) * 100}%`;
+  qTag.textContent = q.tag;
+  qText.textContent = q.q;
+
+  optsEl.innerHTML = "";
+  optsEl.className = "opts" + (q.type === "ox" ? " ox" : "");
+  const list = q.type === "ox" ? ["O (맞다)", "X (틀리다)"] : q.options;
+
+  const picked = state.answers[state.idx];
+  list.forEach((label, i) => {
+    const b = document.createElement("button");
+    b.className = "opt";
+    b.textContent = label;
+    if (picked !== undefined) {
+      b.disabled = true;
+      if (i === q.ans) b.classList.add("correct");
+      else if (i === picked) b.classList.add("wrong");
+    }
+    b.addEventListener("click", () => pick(i));
+    optsEl.appendChild(b);
+  });
+
+  if (picked !== undefined) {
+    showExplain(picked === q.ans, q.exp);
+  } else {
+    expEl.classList.remove("show");
+    nextBtn.classList.add("hidden");
+  }
+}
+
+function pick(i) {
+  if (state.answers[state.idx] !== undefined) return;
+  const q = QUESTIONS[state.idx];
+  state.answers[state.idx] = i;
+  if (i === q.ans) state.score += 1;
+  save();
+  render();
+}
+
+function showExplain(ok, text) {
+  verdictEl.textContent = ok ? "정답입니다!" : "아쉽지만 다시 짚어볼까요?";
+  verdictEl.className = "verdict " + (ok ? "ok" : "no");
+  expBody.textContent = text;
+  expEl.classList.add("show");
+  nextBtn.textContent = state.idx === QUESTIONS.length - 1 ? "결과 보기" : "다음 문제";
+  nextBtn.classList.remove("hidden");
+}
+
+nextBtn.addEventListener("click", () => {
+  state.idx += 1;
+  save();
+  render();
+});
+
+function showResult() {
+  quizView.classList.add("hidden");
+  resultView.classList.remove("hidden");
+  document.getElementById("final-score").textContent = `${state.score} / ${QUESTIONS.length}`;
+  let g = "", d = "";
+  if (state.score >= 11) {
+    g = "생활사적 성경 읽기의 달인";
+    d = "11가지 논지와 사회경제적 방법론 비판을 정확히 꿰뚫고 계시네요.";
+  } else if (state.score >= 8) {
+    g = "통념을 넘어선 통찰자";
+    d = "핵심 논지는 잘 잡으셨어요. 헷갈린 몇 가지 지점만 아래에서 복기해 보세요.";
+  } else {
+    g = "다시 걸어보는 베들레헴";
+    d = "익숙한 통념과 생활사적 비판을 구분하는 좋은 출발점입니다!";
+  }
+  document.getElementById("final-grade").textContent = g;
+  document.getElementById("final-desc").textContent = d;
+
+  const rList = document.getElementById("review-list");
+  rList.innerHTML = "";
+  const wrongs = QUESTIONS.map((q, idx) => ({ q, idx })).filter(x => state.answers[x.idx] !== x.q.ans);
+  document.getElementById("wrong-wrap").classList.toggle("hidden", wrongs.length === 0);
+  wrongs.forEach(({ q, idx }) => {
+    const div = document.createElement("div");
+    div.className = "rev-item";
+    div.innerHTML = `<strong>${idx + 1}. [${q.tag}] ${q.q}</strong><span>${q.exp}</span>`;
+    rList.appendChild(div);
+  });
+}
+
+document.getElementById("retry-btn").addEventListener("click", () => {
+  state = { idx: 0, score: 0, answers: {} };
+  save();
+  render();
+});
+
+render();
+</script>
+</body>
+</html>

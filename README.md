@@ -5,17 +5,20 @@
 - [요르단 여행·문화 퀴즈](jordan/) — 12문제
 - [이집트 여행·문화 퀴즈](egypt/) — 12문제
 - [예수 탄생 배경 퀴즈](nativity/) — 11문제 (배경으로 성경 읽기)
+- [예수 탄생, 집의 구조인가 사람의 삶인가](nativity-housing/) — 12문제 (주거·환대 논지 심화편)
 
 ## 구성
 
 | 경로 | 내용 |
 | --- | --- |
-| `index.html` | 세 퀴즈로 안내하는 첫 화면 |
+| `index.html` | 네 퀴즈로 안내하는 첫 화면 |
 | `jordan/index.html` | 요르단 퀴즈 (O/X·4지선다 12문항) |
 | `egypt/index.html` | 이집트 퀴즈 (O/X·4지선다 12문항) |
 | `nativity/index.html` | 예수 탄생 배경 퀴즈 (O/X·4지선다 11문항, 비판적 검토 해설) |
+| `nativity-housing/index.html` | 예수 탄생 주거·환대 논지 퀴즈 (O/X·4지선다 12문항, 베일리 모델 11가지 논지) |
 | `assets/jordan-og.png`, `assets/egypt-og.png` | 카카오톡·SNS 링크 미리보기 이미지 (800×400) |
 | `assets/nativity-og.png` | 예수 탄생 배경 퀴즈 링크 미리보기 이미지 (1200×630) |
+| `assets/nativity-housing-og.png` | 예수 탄생 주거·환대 논지 퀴즈 링크 미리보기 이미지 (1200×630) |
 
 정적 HTML만으로 동작하며 서버·빌드 과정이 필요 없습니다. `.nojekyll`로 Jekyll 처리를 끕니다.
 
